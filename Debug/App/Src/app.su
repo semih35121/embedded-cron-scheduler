@@ -1,0 +1,3 @@
+app.c:32:6:App_UartSend	16	static
+app.c:39:6:App_Logf	144	static
+app.c:51:6:App_Init	16	static,ignoring_inline_asm

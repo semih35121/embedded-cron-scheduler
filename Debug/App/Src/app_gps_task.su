@@ -1,0 +1,2 @@
+app_gps_task.c:15:13:GpsTask	208	static
+app_gps_task.c:80:6:App_GpsTaskCreate	16	static

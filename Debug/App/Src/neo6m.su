@@ -1,0 +1,2 @@
+neo6m.c:6:15:nmea_degmin_to_deg	48	static
+neo6m.c:14:6:neo6m_parse_line	240	static

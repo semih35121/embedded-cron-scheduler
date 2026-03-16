@@ -1,0 +1,12 @@
+timeserver.c:14:12:days_in_month_simple	24	static
+timeserver.c:26:16:rtc_to_epoch_seconds	112	static
+timeserver.c:51:16:diff_seconds	48	static
+timeserver.c:61:13:parse_yymmddhhmmss	56	static
+timeserver.c:81:13:update_job_next_run	72	static
+timeserver.c:119:13:CronTask	56	static
+timeserver.c:166:6:timeserver_init	16	static
+timeserver.c:178:10:timeserver_add_job	72	static
+timeserver.c:216:6:timeserver_remove_job	24	static
+timeserver.c:244:6:timeserver_tick	24	static
+timeserver.c:276:6:timeserver_sort_by_next_run	48	static
+timeserver.c:354:6:timeserver_task_create	24	static

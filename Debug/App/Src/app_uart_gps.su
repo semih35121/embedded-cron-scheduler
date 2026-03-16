@@ -1,0 +1,7 @@
+app_uart_gps.c:13:17:used	4	static
+app_uart_gps.c:18:13:push_bytes	24	static
+app_uart_gps.c:32:13:peek	24	static
+app_uart_gps.c:40:13:pop_n	24	static
+app_uart_gps.c:47:13:extract_lines_from_isr	160	static,ignoring_inline_asm
+app_uart_gps.c:87:6:App_UartGps_StartRxToIdle	8	static
+app_uart_gps.c:94:6:App_OnGpsUartRxEventFromISR	16	static

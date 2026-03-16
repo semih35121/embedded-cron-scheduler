@@ -1,0 +1,2 @@
+geo.c:4:15:deg2rad	16	static
+geo.c:6:8:geo_haversine_m	112	static

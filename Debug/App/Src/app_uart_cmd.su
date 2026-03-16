@@ -1,0 +1,2 @@
+app_uart_cmd.c:9:6:App_UartCmd_StartRxToIdle	8	static
+app_uart_cmd.c:16:6:App_OnCmdUartRxEventFromISR	96	static,ignoring_inline_asm

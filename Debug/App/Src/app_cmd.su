@@ -1,0 +1,8 @@
+app_cmd.c:23:13:i2c_write	40	static
+app_cmd.c:32:13:i2c_read	40	static
+app_cmd.c:41:13:starts_with	16	static
+app_cmd.c:42:13:led_set	16	static
+app_cmd.c:45:13:TxTask	152	static
+app_cmd.c:61:13:SensorTask	176	static
+app_cmd.c:81:13:CmdTask	320	static
+app_cmd.c:134:6:App_CmdTaskCreate	24	static

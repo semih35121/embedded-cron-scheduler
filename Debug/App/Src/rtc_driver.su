@@ -1,0 +1,4 @@
+rtc_driver.c:28:16:bcd2bin	16	static
+rtc_driver.c:33:16:bin2bcd	16	static
+rtc_driver.c:38:6:rtc_get_time	48	static
+rtc_driver.c:74:6:rtc_set_time	56	static
